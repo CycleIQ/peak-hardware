@@ -8,13 +8,13 @@ rotate(a = 0, v = [1, 0, 0]) {
 			difference() {
 				linear_extrude(height = 2.2000000000) {
 					offset(r = 1.2000000000) {
-						import(file = "/Users/dkomeza/Github/peak/hardware/utils/peak-EdgeCuts.dxf", origin = [0, 0]);
+						import(file = "peak-EdgeCuts.dxf", origin = [0, 0]);
 					}
 				}
 				translate(v = [0, 0, 0.5000000000]) {
 					linear_extrude(height = 2.2000000000) {
 						offset(r = 0.2000000000) {
-							import(file = "/Users/dkomeza/Github/peak/hardware/utils/peak-EdgeCuts.dxf", origin = [0, 0]);
+							import(file = "peak-EdgeCuts.dxf", origin = [0, 0]);
 						}
 					}
 				}
@@ -22,7 +22,7 @@ rotate(a = 0, v = [1, 0, 0]) {
 		}
 		linear_extrude(center = true, height = 2.0000000000) {
 			translate(v = [0, 0, 0]) {
-				import(file = "/Users/dkomeza/Github/peak/hardware/utils/peak-PasteBottom.dxf", origin = [0, 0]);
+				import(file = "peak-PasteBottom.dxf", origin = [0, 0]);
 			}
 		}
 	}
