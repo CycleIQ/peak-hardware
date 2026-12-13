@@ -30,6 +30,21 @@ fp-info-cache
 *.xml
 *.csv
 
-production/*
-!production/peak.zip
-!production/README.md
+# Generated fabrication outputs. Regenerate them from the KiCad sources (see
+# README.md); each hardware revision's outputs are attached to its GitHub
+# release instead of being committed.
+dfm/
+production/
+bom/ibom.html
+peak.pdf
+peak.step
+peak.3mf
+place_footprints.log
+utils/*.stl
+utils/*.dxf
+
+# macOS
+.DS_Store
+
+# Output of scripts/export-outputs.sh
+build/
