@@ -45,3 +45,6 @@ utils/*.dxf
 
 # macOS
 .DS_Store
+
+# Output of scripts/export-outputs.sh
+build/
